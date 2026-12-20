@@ -1,5 +1,7 @@
 # Piano Spiral — Guitarra ↔ Espiral de longitudes de onda
 
+**[Live demo](https://bertrandbke.github.io/piano-spiral/)**
+
 Application web interactive (fichier unique `index.html`) qui relie les notes d'une guitare aux **longueurs d'onde du son**.
 
 - **Plage :** C1 (65,41 Hz) → C6 (2093 Hz), 61 notes.
@@ -16,7 +18,7 @@ Clavier ordinateur (mode Piano) : `Z X C V B N M , ; : !` = C3–B3, `Q W E R T 
 
 ## En ligne
 
-Une fois GitHub Pages activé : https://bertrandbke.github.io/piano-spiral/
+Live demo : https://bertrandbke.github.io/piano-spiral/
 
 ## Licence
 

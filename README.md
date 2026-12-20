@@ -1,25 +1,25 @@
-# Piano Spiral — Guitarra ↔ Espiral de longitudes de onda
+# Piano Spiral — Guitar ↔ Sound Wavelength Spiral
 
 **[Live demo](https://bertrandbke.github.io/piano-spiral/)**
 
-Application web interactive (fichier unique `index.html`) qui relie les notes d'une guitare aux **longueurs d'onde du son**.
+Interactive web application (single `index.html` file) that connects guitar notes to **sound wavelengths**.
 
-- **Plage :** C1 (65,41 Hz) → C6 (2093 Hz), 61 notes.
-- **Idée :** une octave = une longueur d'onde ×2. La spirale (2D) / le cône (3D) place chaque note à une distance proportionnelle à λ = 344/f.
-- **Claviers :** Piano (Piano/Iso) et échelle logarithmique/linéaire de fréquences.
-- **Entrées :** souris/tactile, clavier d’ordinateur, et Web MIDI (Chrome/Edge).
-- **Audio :** 13 échantillons de guitare réels (banque personnelle de l’auteur), avec transposition pour les notes les plus aiguës ; synthèse Web Audio en repli.
+- **Range:** C1 (65.41 Hz) → C6 (2093 Hz), 61 notes.
+- **Idea:** one octave = wavelength ×2. The 2D spiral / 3D cone places each note at a distance proportional to λ = 344/f.
+- **Views:** Piano / Iso keyboard and a linear/logarithmic-style frequency scale.
+- **Inputs:** mouse/touch, computer keyboard, and Web MIDI (Chrome/Edge).
+- **Audio:** 13 real guitar samples (author's personal bank), with transposition for the highest notes; Web Audio synthesis as fallback.
 
-## Utilisation
+## Usage
 
-Ouvrir `index.html` dans un navigateur (Chrome recommandé pour le Web MIDI).
+Open `index.html` in a browser (Chrome recommended for Web MIDI).
 
-Clavier ordinateur (mode Piano) : `Z X C V B N M , ; : !` = C3–B3, `Q W E R T Y U` = C4–B4, `I 9 O 0 P` = C5–E5. `Verrou Maj` baisse de 2 octaves.
+Computer keyboard (Piano mode): `Z X C V B N M , ; : !` = C3–B3, `Q W E R T Y U` = C4–B4, `I 9 O 0 P` = C5–E5. `Caps Lock` lowers by 2 octaves.
 
-## En ligne
+## Online
 
-Live demo : https://bertrandbke.github.io/piano-spiral/
+Live demo: https://bertrandbke.github.io/piano-spiral/
 
-## Licence
+## License
 
-Code et concept : à préciser par l’auteur. Les échantillons audio sont des enregistrements de guitare réalisés par l’auteur (BertrandBKE) — usage personnel/démonstration.
+Code and concept: to be specified by the author. The audio samples are guitar recordings made by the author (BertrandBKE) — personal/demo use.
